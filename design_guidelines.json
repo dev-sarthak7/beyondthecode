@@ -1,0 +1,182 @@
+{
+  "project_info": {
+    "name": "Sarthak Satish Borekar - Award-Winning Voice-First Personal Portfolio",
+    "target_role": "Wispr Flow Voice-First Engineering Challenge",
+    "candidate": "Sarthak Satish Borekar",
+    "education": "CS Engineering Student at VIT (Graduating 2027)",
+    "app_type": "Single-Page Creative Developer Portfolio (React JS + Tailwind CSS)",
+    "theme_support": "Dual-Theme (Light & Dark with interactive toggle in navbar)"
+  },
+  "design_philosophy": {
+    "core_concept": "Liquid Audio-Glass Minimalism: Merging Apple-level high-end visual precision with futuristic voice-first developer interfaces",
+    "principles": [
+      "Tactile Minimalism: Apple-inspired spacing, crystal glassmorphism, precise 1px borders, subtle ambient glow.",
+      "Voice-First Kinetic Tone: Dynamic waveform motifs, audio signal spectrums, live prompt-to-code transformation pipelines.",
+      "Asymmetric Tension & Breathing Room: Bento grid with dynamic ratios, off-center focal points, zero visual crowding.",
+      "Contrast & Micro-Interactions: Sharp state transitions, cursor-driven spotlight effects, line-by-line typographic reveals."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "display": {
+        "family": "Outfit / Syne / Clash Display",
+        "weights": ["400", "600", "700", "800"],
+        "usage": "H1 Hero, H2 Section Headlines, Project Titles",
+        "rule": "Strictly NO Inter, Roboto, or Space Grotesk for Headings. Use tight tracking (tracking-tight or tracking-tighter)."
+      },
+      "body": {
+        "family": "Plus Jakarta Sans / Manrope",
+        "weights": ["400", "500", "600"],
+        "usage": "Paragraphs, Case Study details, Navigation, Subtitles"
+      },
+      "code_mono": {
+        "family": "JetBrains Mono / Fira Code",
+        "weights": ["400", "500", "700"],
+        "usage": "Metrics, Ratings (LeetCode 1510, Codeforces 1220), Code snippets, Terminal prompts, Data tags"
+      }
+    },
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "subsection_h3": "text-xl sm:text-2xl font-semibold",
+      "card_h4": "text-lg sm:text-xl font-medium",
+      "body_text": "text-base sm:text-lg leading-relaxed text-muted-foreground",
+      "label_overline": "text-xs font-mono uppercase tracking-[0.25em]"
+    }
+  },
+  "colors": {
+    "shared_accent": {
+      "primary_violet": "#6366F1",
+      "violet_glow": "rgba(99, 102, 241, 0.35)",
+      "sonic_cyan": "#38BDF8",
+      "waveform_emerald": "#10B981",
+      "gradient_voice": "linear-gradient(135deg, #6366F1 0%, #A855F7 50%, #38BDF8 100%)"
+    },
+    "dark_theme": {
+      "background": "#09090B",
+      "surface_card": "#121215",
+      "surface_glass": "rgba(18, 18, 21, 0.75)",
+      "border_subtle": "rgba(255, 255, 255, 0.08)",
+      "border_active": "rgba(99, 102, 241, 0.5)",
+      "text_main": "#F4F4F5",
+      "text_muted": "#A1A1AA",
+      "text_dim": "#71717A"
+    },
+    "light_theme": {
+      "background": "#FBFBFD",
+      "surface_card": "#FFFFFF",
+      "surface_glass": "rgba(255, 255, 255, 0.8)",
+      "border_subtle": "rgba(0, 0, 0, 0.08)",
+      "border_active": "rgba(99, 102, 241, 0.5)",
+      "text_main": "#09090B",
+      "text_muted": "#52525B",
+      "text_dim": "#71717A"
+    }
+  },
+  "layout_and_bento": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6 lg:gap-8",
+    "bento_spans": {
+      "featured_hero": "col-span-full lg:col-span-8 row-span-2",
+      "metric_box": "col-span-full md:col-span-4 lg:col-span-4",
+      "wide_case": "col-span-full lg:col-span-12",
+      "side_card": "col-span-full md:col-span-6 lg:col-span-6"
+    }
+  },
+  "key_sections": [
+    {
+      "id": "hero",
+      "name": "Beyond the Code",
+      "features": [
+        "Kinetic Headline: 'Beyond the Code' with masked line-by-line reveal using Framer Motion",
+        "Supporting Statement: CS Engineer @ VIT '27 building next-generation voice-first intelligent software",
+        "Wispr Voice Waveform Visualizer: Live audio amplitude wave bars animated on speech input demo button",
+        "Availability Pill: Live pulsing indicator ('Available for Summer/Fall 2026 Internships & Launching Wispr Challenge')",
+        "CTAs: 'Explore My Work' primary button with kinetic glow + 'Spoken Idea Playground' voice demo button",
+        "Social Links: GitHub, LinkedIn, Email, LeetCode profile links with hover micro-scales"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "Architectural Journey & DNA",
+      "features": [
+        "Conversational Journey narrative explaining transition from low-level systems logic to AI document intelligence & voice interfaces",
+        "Core Skill Pillars: Systems Programming, AI/NLP Engineering, Voice Agent Latency Optimization, Full-Stack Architecture"
+      ]
+    },
+    {
+      "id": "projects",
+      "name": "Case Studies & Engineering Highlights",
+      "projects": [
+        {
+          "title": "Documind AI",
+          "subtitle": "Multimodal Document Intelligence Platform",
+          "tech": ["Python", "FastAPI", "React", "Vector Embeddings", "RAG Pipeline"],
+          "description": "High-throughput document analysis engine converting unstructured PDF/Image data into structured semantic graphs."
+        },
+        {
+          "title": "Neuroblitz",
+          "subtitle": "Cognitive Brain Training & Focus Analytics",
+          "tech": ["React", "Tailwind", "Canvas API", "Framer Motion", "Realtime Telemetry"],
+          "description": "Adaptive cognitive measurement suite tracking working memory, reflex thresholds, and visual focus decay."
+        },
+        {
+          "title": "AI/NLP Risk Engine (S&P Global & Crisil Hackathon Winner)",
+          "subtitle": "Automated Financial Risk & Compliance Analyzer",
+          "tech": ["NLP Transformers", "Financial Sentiment", "Python", "FastAPI", "Recharts"],
+          "description": "Award-winning risk scoring pipeline parsing thousands of regulatory disclosures in seconds to highlight exposure signals."
+        }
+      ]
+    },
+    {
+      "id": "engineering_mindset",
+      "name": "How I Think",
+      "features": [
+        "Interactive Mindset Cards: 'Voice-First Latency Budgets (<200ms)', 'Defensive Systems Architecture', 'Clean Code & Measurable Impact'",
+        "Filterable engineering principles with interactive modal/expanders"
+      ]
+    },
+    {
+      "id": "journey_timeline",
+      "name": "Metrics & Milestones",
+      "metrics": [
+        {"label": "LeetCode Problems Solved", "value": "300+"},
+        {"label": "LeetCode Max Rating", "value": "1510"},
+        {"label": "Codeforces Rating", "value": "1220"},
+        {"label": "University", "value": "VIT Vellore (CS Eng '27)"},
+        {"label": "Hackathons & Recognitions", "value": "S&P Global / Crisil Hackathon Winner"}
+      ]
+    },
+    {
+      "id": "wispr_flow_experience",
+      "name": "An Idea Spoken Into Existence",
+      "features": [
+        "Step-by-step interactive workflow visualizer for Wispr Flow: [Idea] -> [Voice Input] -> [LLM Structuring] -> [Code Generation] -> [Product]",
+        "Interactive Spoken Prompt Simulator: Click pre-set voice prompts (e.g. 'Build a real-time risk dashboard') to watch the UI instantly assemble live!"
+      ]
+    },
+    {
+      "id": "contact_footer",
+      "name": "Connect & Editorial Footer",
+      "features": [
+        "Slow Editorial Marquee running background keywords: 'VOICE-FIRST UI • INTELLIGENT SYSTEMS • VIT 2027 • FULL STACK ARCHITECTURE'",
+        "Direct Contact Form + One-click Email Copy + Interactive Calendar booking trigger",
+        "Original SVG Waveform Logo Mark footer badge"
+      ]
+    }
+  ],
+  "image_urls": {
+    "abstract_3d_glass": "https://images.unsplash.com/photo-1546349851-64285be8e9fa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHw0fHxtaW5pbWFsaXN0JTIwYWJzdHJhY3QlMjAzZCUyMGdsYXNzJTIwYXJjaGl0ZWN0dXJhbCUyMHN0cnVjdHVyZSUyMGRhcmslMjBsaWdodHxlbnwwfHx8fDE3OTM4MDkzNzl8MA&ixlib=rb-4.1.0&q=85",
+    "sound_waveform": "https://images.unsplash.com/photo-1724185773486-0b39642e607e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHxzb3VuZCUyMHdhdmVmb3JtJTIwYXVkaW8lMjB2aXN1YWxpemF0aW9uJTIwc2xlZWslMjBtaW5pbWFsfGVufDB8fHx8MTc5MzgwOTM3OXww&ixlib=rb-4.1.0&q=85",
+    "developer_workspace": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxzbGVlayUyMGRhcmslMjBzb2Z0d2FyZSUyMGVuZ2luZWVyJTIwd29ya3NwYWNlJTIwY29kZSUyMHNldHVwJTIwbWluaW1hbHxlbnwwfHx8fDE3OTM4MDkzODV8MA&ixlib=rb-4.1.0&q=85",
+    "neural_network_abstract": "https://images.unsplash.com/photo-1617994452722-4145e196248b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwxfHxzb3VuZCUyMHdhdmVmb3JtJTIwYXVkaW8lMjB2aXN1YWxpemF0aW9uJTIwc2xlZWslMjBtaW5pbWFsfGVufDB8fHx8MTc5MzgwOTM3OXww&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Build a single-page creative portfolio in /app/frontend/src/App.js with custom sub-components.",
+    "Support dark and light theme seamlessly via state or data-theme attribute, with smooth color transitions.",
+    "Integrate Lucide React icons for crisp interactive elements.",
+    "Implement Sonner toast notifications when copying email, submitting contact form, or testing the voice playground.",
+    "Ensure ALL key text, inputs, buttons, and metrics include data-testid attributes for testing.",
+    "Use framer-motion for line reveals, tab switches, and wave height animations."
+  ]
+}
